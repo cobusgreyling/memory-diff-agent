@@ -2,6 +2,8 @@
 
 > A LangGraph research partner whose memory is **visible**, **reviewable**, and **git-backed**.
 
+📝 **Read the blog post:** [BLOG.md](BLOG.md) — the full write-up of why this exists and how it works.
+
 After every turn, the agent proposes patches to its own memory store. You see a colored diff *before* anything is written, approve or skip, and every applied change is committed to a private git repo inside the store directory. You can `git log`, `git blame`, and `git checkout` your agent's mind.
 
 ```
