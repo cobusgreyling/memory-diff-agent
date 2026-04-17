@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# The runtime memory store is a nested git repo; ignore it from the outer repo
+memory_store/
+!memory_store/.keep
