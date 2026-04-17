@@ -1,3 +1,5 @@
+![memory-diff-agent — git log your agent's mind](images/memory-diff-agent.jpg)
+
 # memory-diff-agent
 
 > A LangGraph research partner whose memory is **visible**, **reviewable**, and **git-backed**.
